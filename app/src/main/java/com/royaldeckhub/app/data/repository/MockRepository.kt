@@ -1,6 +1,7 @@
 package com.royaldeckhub.app.data.repository
 
 import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
 import com.royaldeckhub.app.data.model.Comment
 import com.royaldeckhub.app.data.model.Element
 
@@ -21,6 +22,9 @@ object MockRepository {
 
     // Favorites State (Reactive List of IDs)
     val favoriteIds = mutableStateListOf<Int>()
+    
+    // Login State
+    var isLoggedIn = mutableStateOf(false)
 
     // Comments State
     val comments = mutableStateListOf<Comment>(
@@ -39,6 +43,10 @@ object MockRepository {
             favoriteIds.add(elementId)
         }
     }
+    
+    fun toggleLogin() {
+        isLoggedIn.value = !isLoggedIn.value
+    }
 
     fun addComment(elementId: Int, text: String, author: String = "User") {
         val newId = (comments.maxOfOrNull { it.id } ?: 0) + 1
@@ -51,5 +59,9 @@ object MockRepository {
     
     fun getElement(id: Int): Element? {
         return elements.find { it.id == id }
+    }
+    
+    fun getElementByName(name: String): Element? {
+        return elements.find { it.name == name }
     }
 }

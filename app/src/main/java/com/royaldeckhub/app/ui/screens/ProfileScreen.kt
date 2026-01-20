@@ -1,6 +1,5 @@
 package com.royaldeckhub.app.ui.screens
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -18,21 +17,20 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.royaldeckhub.app.R
 import com.royaldeckhub.app.ui.theme.RoyalGold
 
 @Composable
-fun ProfileScreen() {
-    var isLoggedIn by remember { mutableStateOf(false) }
-
+fun ProfileScreen(
+    isLoggedIn: Boolean,
+    onLoginToggle: () -> Unit
+) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -44,7 +42,7 @@ fun ProfileScreen() {
             modifier = Modifier
                 .size(120.dp)
                 .clip(CircleShape)
-                .background(RoyalGold), // Avatar bg
+                .background(RoyalGold), 
             contentAlignment = Alignment.Center
         ) {
             Icon(
@@ -59,30 +57,30 @@ fun ProfileScreen() {
         
         if (isLoggedIn) {
             Text(
-                text = "KingBlue User",
+                text = stringResource(R.string.user_name),
                 style = MaterialTheme.typography.headlineMedium
             )
             Spacer(modifier = Modifier.height(8.dp))
             Text(
-                text = "Arena 15 • 5000 Trophies",
+                text = stringResource(R.string.user_rank),
                 style = MaterialTheme.typography.bodyMedium
             )
         } else {
             Text(
-                text = "Guest",
+                text = stringResource(R.string.guest),
                 style = MaterialTheme.typography.headlineMedium
             )
             Spacer(modifier = Modifier.height(8.dp))
             Text(
-                text = "Log in to save your decks.",
+                text = stringResource(R.string.login_msg),
                 style = MaterialTheme.typography.bodyMedium
             )
         }
         
         Spacer(modifier = Modifier.height(32.dp))
         
-        Button(onClick = { isLoggedIn = !isLoggedIn }) {
-            Text(text = if (isLoggedIn) "Logout" else "Login")
+        Button(onClick = onLoginToggle) {
+            Text(text = if (isLoggedIn) stringResource(R.string.logout) else stringResource(R.string.login))
         }
     }
 }

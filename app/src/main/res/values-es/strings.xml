@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">RoyalDeckHub</string>
+    <string name="home">Inicio</string>
+    <string name="favorites">Favoritos</string>
+    <string name="profile">Perfil</string>
+    <string name="about">Información</string>
+    <string name="search_placeholder">Buscar cartas...</string>
+    <string name="no_favorites">¡No hay favoritos aún!</string>
+    <string name="delete_favorite_title">Eliminar Favorito</string>
+    <string name="delete_favorite_msg">¿Seguro que quieres eliminar esta carta de favoritos?</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="guest">Invitado</string>
+    <string name="login_msg">Inicia sesión para guardar tus mazos.</string>
+    <string name="user_name">Usuario KingBlue</string>
+    <string name="user_rank">Arena 15 • 5000 Trofeos</string>
+    <string name="select_item">Selecciona un ítem para ver detalles</string>
+    <string name="details_not_found">Detalles no encontrados</string>
+    <string name="card_details">Detalles de Carta</string>
+    <string name="fav_details">Detalles de Favorito</string>
+    <string name="add_to_fav">Añadir a Favoritos</string>
+    <string name="remove_from_fav">Eliminar de Favoritos</string>
+    <string name="cost">Coste:</string>
+    <string name="comments">Comentarios</string>
+    <string name="add_comment">Añadir Comentario</string>
+</resources>

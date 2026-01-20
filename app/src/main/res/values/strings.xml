@@ -1,3 +1,28 @@
 <resources>
     <string name="app_name">RoyalDeckHub</string>
+    <string name="home">Home</string>
+    <string name="favorites">Favorites</string>
+    <string name="profile">Profile</string>
+    <string name="about">About</string>
+    <string name="search_placeholder">Search cards...</string>
+    <string name="no_favorites">No favorites yet!</string>
+    <string name="delete_favorite_title">Delete Favorite</string>
+    <string name="delete_favorite_msg">Are you sure you want to remove this card from favorites?</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="guest">Guest</string>
+    <string name="login_msg">Log in to save your decks.</string>
+    <string name="user_name">KingBlue User</string>
+    <string name="user_rank">Arena 15 • 5000 Trophies</string>
+    <string name="select_item">Select an item to view details</string>
+    <string name="details_not_found">Details not found</string>
+    <string name="card_details">Card Details</string>
+    <string name="fav_details">Favorite Details</string>
+    <string name="add_to_fav">Add to Favorites</string>
+    <string name="remove_from_fav">Remove from Favorites</string>
+    <string name="cost">Cost:</string>
+    <string name="comments">Comments</string>
+    <string name="add_comment">Add Comment</string>
 </resources>

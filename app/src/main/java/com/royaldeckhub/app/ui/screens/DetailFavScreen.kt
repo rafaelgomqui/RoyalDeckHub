@@ -21,8 +21,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.royaldeckhub.app.R
 import com.royaldeckhub.app.data.model.Comment
 import com.royaldeckhub.app.data.model.Element
 import com.royaldeckhub.app.ui.components.CommentItem
@@ -41,7 +43,7 @@ fun DetailFavScreen(
                 onClick = onAddComment,
                 containerColor = MaterialTheme.colorScheme.secondary
             ) {
-                Icon(Icons.Default.Add, contentDescription = "Add Comment")
+                Icon(Icons.Default.Add, contentDescription = stringResource(R.string.add_comment))
             }
         }
     ) { padding ->
@@ -52,7 +54,6 @@ fun DetailFavScreen(
             contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            // Header: Minimal Details
             item {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -76,19 +77,17 @@ fun DetailFavScreen(
                 }
                 Spacer(modifier = Modifier.height(16.dp))
                 Text(
-                    text = "Comments",
+                    text = stringResource(R.string.comments),
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.Bold
                 )
                 Spacer(modifier = Modifier.height(8.dp))
             }
 
-            // Comments List
             items(comments) { comment ->
                 CommentItem(comment = comment)
             }
             
-            // Spacer for FAB
             item {
                 Spacer(modifier = Modifier.height(72.dp))
             }
